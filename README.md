@@ -1,6 +1,6 @@
 # PWM Generator - Serial Input
 
-Program untuk generate sinyal PWM pada ESP32-S3 dengan input nilai microseconds dari Serial Terminal.
+Program untuk generate sinyal PWM pada ESP32-S3 (ledcWrite method) dengan input nilai microseconds dari Serial Terminal.
 
 ## Deskripsi
 
@@ -148,3 +148,4 @@ ESP32-S3
 Chandra P 
 Version: 1.0  
 Date: 2026
+
